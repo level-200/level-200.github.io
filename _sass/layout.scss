@@ -54,10 +54,12 @@
 
 .main {
   margin: auto;
+  padding-top: $header-height;
 
   @include mq(md) {
     position: relative;
     max-width: 100%;
+    padding-top: $header-height;
   }
 }
 
@@ -75,7 +77,7 @@
 
 .main-header {
   z-index: 1;
-  position: sticky;
+  position: fixed;
 
   @include mq(md) {
     display: flex;
@@ -83,6 +85,7 @@
     height: $header-height;
     top: 0;
     border-bottom: $border $border-color;
+    width: calc(100% - $nav-width);
   }
 
   &.nav-open {
@@ -109,7 +112,7 @@
 
   &.nav-open {
     display: block;
-    position: absolute;
+    position: fixed;
     top: $header-height;
     left: 0;
     right: 0;
@@ -126,14 +129,17 @@
     display: block;
     overflow-y: auto;
     flex: 1 1 auto;
+    padding-top: $header-height;
   }
 }
 
 .site-header {
+  position: fixed;
   display: flex;
   min-height: $header-height;
   align-items: center;
   border-bottom: $border $border-color;
+  background-color: $body-background-color;
 
   @include mq(md) {
     height: $header-height;
