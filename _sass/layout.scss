@@ -135,6 +135,7 @@
 
 .site-header {
   position: fixed;
+  top: 0;
   display: flex;
   min-height: $header-height;
   align-items: center;
