@@ -78,7 +78,7 @@
 .main-header {
   z-index: 1;
   position: fixed;
-  width: calc(100% - $nav-width);
+  width: calc(100% - 16.5rem); //For some reason, the live site doesn't like me using $nav-width instead of 16.5rem
 
   @include mq(md) {
     display: flex;
