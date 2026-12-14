@@ -145,6 +145,14 @@
   @include mq(md) {
     height: $header-height;
     max-height: $header-height;
+    left: calc(-1px - $gutter-spacing-sm);
+    width: $nav-width;
+    padding-left: $gutter-spacing-sm;
+  }
+
+  @include mq(lg) {
+    left: -1px;
+    padding-left: 0;
   }
 }
 
