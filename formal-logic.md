@@ -232,7 +232,7 @@ We have $p \rightarrow (p \vee q)$ and $p \rightarrow (q \vee p)$ for all formul
 
 **Proof.** Suppose we have $p$.
 
-Then if we have $\neg (p \vee q)$, i.e., $\neg \neg ((\neg p) \wedge \neg q)$, we may derive $(\neg p) \wedge \neg q$ by substitution from [Negation Is Cyclic](/formal-logic##theorem-negation-is-cyclic), thus deriving $\neg p$.
+Then if we have $\neg (p \vee q)$, i.e., $\neg \neg ((\neg p) \wedge \neg q)$, we may derive $(\neg p) \wedge \neg q$ by substitution from [Negation Is Cyclic](/formal-logic#theorem-negation-is-cyclic), thus deriving $\neg p$.
 
 Thus, we have $[(\neg (p \vee q)) \rightarrow \neg p] \wedge p$; it follows from [Negation Definition](/formal-logic#axiom-negation-definition) that we have $p \vee q$.
 
@@ -244,7 +244,7 @@ We have $((p \vee q) \wedge \neg p) \rightarrow q$ and $((p \vee q) \wedge \neg 
 
 **Proof.** Suppose we have $(p \vee q) \wedge \neg p$.
 
-Then if we have $\neg q$, we have $(\neg p) \wedge \neg q$, from which we may derive $\neg \neg ((\neg p) \wedge \neg q)$ using [Negation Is Cyclic](/formal-logic##theorem-negation-is-cyclic), thus arriving at $\neg (p \vee q)$. Hence, we have $(\neg q) \rightarrow \neg (p \vee q)$.
+Then if we have $\neg q$, we have $(\neg p) \wedge \neg q$, from which we may derive $\neg \neg ((\neg p) \wedge \neg q)$ using [Negation Is Cyclic](/formal-logic#theorem-negation-is-cyclic), thus arriving at $\neg (p \vee q)$. Hence, we have $(\neg q) \rightarrow \neg (p \vee q)$.
 
 Thus, we have $[(\neg q) \rightarrow \neg (p \vee q)] \wedge (p \vee q)$, and so we may arrive at $q$ using [Negation Definition](/formal-logic#axiom-negation-definition).
 
@@ -254,7 +254,7 @@ This gets us to $((p \vee q) \wedge \neg p) \rightarrow q$; we may do pretty muc
 
 For any formulas $p_1$ through $p_n$ ($n$ being some number), where $q$ is an arbitrary parenthesization of $p_1 \vee \cdots \vee p_n$ and $r$ is an arbitrary parenthesization of any reordering of $p_1$ through $p_n$ in $p_1 \vee \cdots \vee p_n$, we have $q \leftrightarrow r$.
 
-**Proof.** Both iterated disjunctions can be converted to negated iterated conjunctions of negations: By way of example, for any three formulas $a$, $b$, and $c$, if we have $a \vee (b \vee c)$, we may derive $\neg ((\neg a) \wedge \neg (b \vee c))$, then $\neg [(\neg a) \wedge \neg \neg ((\neg b) \wedge \neg c)]$, then $\neg [(\neg a) \wedge ((\neg b) \wedge \neg c)]$ by [Negation Is Cyclic](/formal-logic##theorem-negation-is-cyclic), and you can see how this would "chain" for more disjunctions.
+**Proof.** Both iterated disjunctions can be converted to negated iterated conjunctions of negations: By way of example, for any three formulas $a$, $b$, and $c$, if we have $a \vee (b \vee c)$, we may derive $\neg ((\neg a) \wedge \neg (b \vee c))$, then $\neg [(\neg a) \wedge \neg \neg ((\neg b) \wedge \neg c)]$, then $\neg [(\neg a) \wedge ((\neg b) \wedge \neg c)]$ by [Negation Is Cyclic](/formal-logic#theorem-negation-is-cyclic), and you can see how this would "chain" for more disjunctions.
 
 Thus, we may convert each iterated disjunction to a negated iterated conjunction, apply [Conjunction Is Commutative and Associative](/formal-logic#theorem-conjunction-is-commutative-and-associative), then "run it backwards" to arrive at the other iterated disjunction. 
 
@@ -266,7 +266,7 @@ We have $p \leftrightarrow (p \vee p)$ for all formulas $p$.
 
 **Proof.** If we have $p$, we have $p \vee p$ by [Addition](/formal-logic#theorem-addition).
 
-If we have $p \vee p$, we have $\neg ((\neg p) \wedge \neg p)$, so we have $\neg \neg p$ by [Conjunction Is Idempotent](/formal-logic#theorem-conjunction-is-idempotent) and thus $p$ by [Negation Is Cyclic](/formal-logic##theorem-negation-is-cyclic).
+If we have $p \vee p$, we have $\neg ((\neg p) \wedge \neg p)$, so we have $\neg \neg p$ by [Conjunction Is Idempotent](/formal-logic#theorem-conjunction-is-idempotent) and thus $p$ by [Negation Is Cyclic](/formal-logic#theorem-negation-is-cyclic).
 
 The result follows. $\blacksquare$
 
@@ -322,7 +322,7 @@ We have $p \vee \neg p$ for all formulas $p$.
 
 **Proof.** Suppose we have $\neg (p \vee \neg p)$.
 
-Then we have $(\neg p) \wedge \neg \neg p$ after some substitutions involving [Negation Is Cyclic](/formal-logic##theorem-negation-is-cyclic), from which we may derive $\neg (p \rightarrow p)$ by [Principle of Explosion](/formal-logic##theorem-principle-of-explosion).
+Then we have $(\neg p) \wedge \neg \neg p$ after some substitutions involving [Negation Is Cyclic](/formal-logic#theorem-negation-is-cyclic), from which we may derive $\neg (p \rightarrow p)$ by [Principle of Explosion](/formal-logic#theorem-principle-of-explosion).
 
 Thus, the result follows from [Conditional Is Reflexive](/formal-logic#theorem-conditional-is-reflexive) and [Negation Definition](/formal-logic#axiom-negation-definition). $\blacksquare$
 
@@ -330,4 +330,4 @@ Thus, the result follows from [Conditional Is Reflexive](/formal-logic#theorem-c
 
 We have $\neg (p \wedge \neg p)$ for all formulas $p$.
 
-**Proof.** It follows from [Law of Excluded Middle](/formal-logic#theorem-principle-of-explosion) that we have $\neg ((\neg p) \wedge \neg \neg p)$; the result follows from substitution via [Negation Definition](/formal-logic#axiom-negation-definition) and [Conjunction Is Commutative and Associative](/formal-logic#theorem-conjunction-is-commutative-and-associative). $\blacksquare$
+**Proof.** It follows from [Law of Excluded Middle](/formal-logic#theorem-law-of-excluded-middle) that we have $\neg ((\neg p) \wedge \neg \neg p)$; the result follows from substitution via [Negation Definition](/formal-logic#axiom-negation-definition) and [Conjunction Is Commutative and Associative](/formal-logic#theorem-conjunction-is-commutative-and-associative). $\blacksquare$
