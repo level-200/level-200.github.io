@@ -8,18 +8,8 @@
             displayAlign: 'left',
             displayIndent: '24px'
         },
-        loader: {load: ['[tex]/mathtools']},
-        tex: {packages: {'[+]': ['mathtools']}}
+        tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']]
+        }
     };
 </script>
-
-<style>
-    mjx-container {
-        display: inline-grid;
-        overflow-x: auto;
-        overflow-y: visible;
-        max-width: 100%;
-        padding: 0.25em 0;
-        min-height: 1.2em;
-    }
-</style>
