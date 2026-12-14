@@ -78,7 +78,7 @@
 .main-header {
   z-index: 1;
   position: fixed;
-  width: 100%;
+  width: calc(100% - $nav-width);
 
   @include mq(md) {
     display: flex;
@@ -86,7 +86,7 @@
     height: $header-height;
     top: 0;
     border-bottom: $border $border-color;
-    width: calc(100% - $nav-width);
+    width: 100%;
   }
 
   &.nav-open {
