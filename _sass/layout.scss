@@ -78,6 +78,7 @@
 .main-header {
   z-index: 1;
   position: fixed;
+  width: 100%;
 
   @include mq(md) {
     display: flex;
